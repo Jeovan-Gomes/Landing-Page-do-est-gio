@@ -1,0 +1,417 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+    --cor-0: #000000;
+    --cor-1: #9f8108;
+    --cor-2: #ffcc00;
+    --cor-fundo: #ffc20d;
+    --cor-3: #ffffff;
+    --cor-bloco: #494a3b;
+    --cor-footer: #74746754;
+
+    --fonts-destaque: "Archivo Black", sans-serif;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--fonts-destaque);
+}
+section { /*menuApp.jsx*/
+    background-color: var(--cor-3);
+    border-radius: 0 0 40% 40%;
+    & div{
+        width: 100%;
+        height: 90px;
+        & #icon-logo{
+            margin-left: 40%;
+            width: 105px;
+            height: 80px;
+            
+        }
+    }
+}
+
+
+
+/*Apresent.jsx*/
+#fundoApre{
+    background-color: var(--cor-3);
+}
+
+.dist{
+    padding-left: 10%;
+    border-radius: 50%;
+}
+
+.fundo-img{
+    padding-top: 20%;
+    border-radius: 100% 0 20% 0 / 100% 0 20% 0;
+    background-color: var(--cor-fundo);
+}
+
+.tam-but{
+    height: 50px;
+    min-width: 160px;
+    padding: 0 20px;
+    border-radius: 50px 5px 35px 0;
+    border: solid 3px;
+}
+
+#tituloApre{
+    font-size: 50px;
+}
+
+.detar-img{
+    z-index: 1;
+}
+
+/*Efeito de fundo carro*/
+.Efect-fundo {
+    position: absolute;
+    background: linear-gradient(135deg, var(--cor-0), var(--cor-1), var(--cor-2));
+    width: 70%;
+    max-width: 450px;
+    height: 200px;
+    border-radius: 10% 60% 0% 40%;
+    
+}
+
+.Efect-fundo-Left {
+    position: absolute;
+    background: linear-gradient(45deg, var(--cor-2), var(--cor-1), var(--cor-0));
+    width: 80%;
+    max-width: 380px;
+    height: 200px;
+    border-radius: 60% 10% 40% 0%;
+    border: solid 1px;
+    z-index: 0;
+}
+
+
+
+.Efect-sobre {
+   border-radius: 0;
+    
+}
+
+.fundo-sobre {
+    background-color: var(--cor-3);
+    padding-bottom: 10pc;
+}
+
+.Sobre-paragrafo{
+    width: 80%;
+}
+
+
+
+.img-tam-1{
+    width: auto;
+}
+
+.Bloco-central{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    padding-top: 2pc;
+    padding-left: 10%;
+    
+}
+
+.Bloco-info1{
+    background-image: linear-gradient(90deg, var(--cor-bloco), var(--cor-0));
+    height: 10pc;
+    border-radius: 3pc;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 54%;
+    padding-left: 2%;
+    padding-right: 5%;
+    & h4{
+        font-size: 20px;
+    }
+    & p{
+        color: var(--cor-3);
+        font-size: 11px;
+    }
+}
+
+.Bloco-info{
+    height: 10pc;
+    width: auto;
+    background-color: var(--cor-bloco);
+    color: var(--cor-fundo);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 3pc;
+    font-family: 'Montserrat', sans-serif;
+    padding-left: 2%;
+    padding-right: 2%;
+    
+    & h4{
+        font-size: 20px;
+    }
+    & p{
+        margin-top: 15px;
+        font-size: 11px;
+        color: var(--cor-3);
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+}
+
+
+
+.img-cell-bloco{
+    height: 40pc;
+    width: auto;
+}
+.tam-Recursos{
+    height: auto;
+    padding-bottom: 7pc;
+}
+
+.fundo-install{
+    background-color: var(--cor-fundo);
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.button-loja{
+    width: 180px;
+    height: 70px;
+    background-color: var(--cor-3);
+    margin-left: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: var(--cor-0) 2px solid;
+    box-shadow: 0 0 10px var(--cor-0);
+    border-radius: 12px 38px 0 0 / 12px 38px 0 0 ;
+}
+
+.install-left{
+    padding-left: 20%;
+    padding-top: 5%;
+}
+
+.text-install{
+    color: var(--cor-3);
+    display: grid;
+    place-items: center;
+    place-content: center;
+    font-size: 40px;
+    padding-top: 5%;
+}
+
+.img-cell-install{
+    display: grid;
+    place-items: center;
+    
+}
+
+.img-div-cell{
+    padding-left: 30%;
+    
+}
+
+.footer-menu{
+    display: grid;
+
+    height: 1pc;
+    place-items: center;
+}
+
+.footer-info{
+    width: 100%;
+    height: 100%;
+    background-color: var(--cor-0);
+    color: var(--cor-3);
+    background-color: var(--cor-footer);
+    display: grid;
+    grid-template-columns: 5fr;
+    place-content: center;
+}
+
+@media (max-width: 1024px) {
+    #fundoApre {
+        grid-template-columns: 1fr;
+        height: 70pc;
+    }
+
+    #tituloApre h1 {
+        font-size: 2.4rem;
+        text-align: center;
+    }
+
+    #fundoApre p {
+        text-align: center;
+        font-size: 1rem;
+    }
+
+    .fundo-img{
+        padding-top: auto;
+    }
+
+    .detar-img {
+        max-width: 220px;
+        margin-top: 20px;
+    }
+
+   .Bloco-central{
+        display: grid;
+        grid-template-columns: 1fr;
+        height: auto;
+   }
+
+   .tam-Recursos{
+    height: 50pc;
+   }
+
+   .img-cell-bloco{
+    height: 25pc;
+    margin-bottom: 5%;
+   }
+
+   .Bloco-info1{
+    margin-top: 25%;
+   }
+
+   .footer-recurso{
+    font-size: 14px;
+   }
+}
+
+
+
+
+
+@media (max-width: 840px) {
+    #fundoApre {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    
+
+    .tam-but {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .detar-img {
+        max-width: 180px;
+    }
+
+    .Efect-fundo {
+        width: 200px;
+        height: 200px;
+    }
+
+    .Efect-sobre {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .Bloco-info{
+        width: 80vw;
+        text-align: center;
+    }
+
+    .text-install{
+        font-size: 30px;
+    }
+
+    .Bloco-info1{
+        width: 25pc;
+    }
+
+    .Bloco-info-conju{
+        width: 100vw;
+        padding-left: 5vw;
+    }
+
+    .img-cell-bloco{
+    height: 20pc;
+    margin-bottom: 5%;
+    padding-left: 10vw;
+   }
+}
+
+@media  (max-width: 700px) {
+    .text-install{
+        font-size: 25px;
+    }
+
+    .footer-recurso{
+    font-size: 9px;
+   }
+}
+
+@media  (max-width: 539px) {
+    .text-install{
+        font-size: 15px;
+    }
+
+   
+
+    .Bloco-info-conju{
+        grid-template-columns: 1fr;
+        
+    }
+
+    .Bloco-info{
+        margin-right: 5vw;
+        & h4{
+            padding-top: 15px;
+            font-size: 18px;
+        }
+
+         & p{
+            margin-top: 5vw;
+            
+            padding-bottom: 15px;
+        }
+    }
+
+    .Bloco-info1{
+        height: auto;
+        width: auto;
+        margin-right: 10vw;
+        & h4{
+            padding-top: 15px;
+            font-size: 18px;
+            margin-left: 10vw;
+        }
+
+        & p{
+            margin-top: 5vw;
+            margin-left: 5vw;
+            font-size: 9px;
+            padding-bottom: 15px;
+        }
+    }
+
+    .img-cell-bloco{
+        height: 20pc;
+        margin-top: 10vw;
+        padding-left: 10vw;
+        margin-bottom: 10vw;
+   }
+
+   .tam-Recursos{
+        height: 60pc;
+   }
+}
